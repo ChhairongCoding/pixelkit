@@ -191,6 +191,13 @@ h2, .field-label { font-size: 15px; font-weight: 690; letter-spacing: -.15px; }
 .footer { display: flex; justify-content: space-between; padding: 17px 0 20px; color: #8f879f; font-size: 11px; }
 .footer span { display: inline-flex; align-items: center; gap: 6px; }
 .spinner { animation: spin 1s linear infinite; }
+.qr-body[data-state="active"] .qr-controls,
+.qr-body[data-state="active"] .preview-top,
+.qr-body[data-state="active"] .qr-stage {
+  animation: enter var(--motion-panel) var(--qr-delay, 0ms) var(--ease-out) both;
+}
+.qr-body .preview-top { --qr-delay: 35ms; }
+.qr-body .qr-stage { --qr-delay: 65ms; }
 .qr-controls .qr-label { margin-bottom: 0; }
 .qr-input {
   color: var(--foreground); min-height: 138px; width: 100%; resize: vertical;
